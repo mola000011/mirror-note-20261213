@@ -22,3 +22,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Angle: last-night self takes command after three snoozes; compliments wait until coffee.
